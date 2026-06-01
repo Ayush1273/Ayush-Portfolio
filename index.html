@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayush Shekhar — AI Engineer Portfolio</title>
+  <meta name="description" content="AI Engineer specializing in LLM fine-tuning, RAG pipelines, and computer vision. Building production-ready AI systems.">
+  <meta property="og:title" content="Ayush Shekhar — AI Engineer">
+  <meta property="og:description" content="Portfolio of Ayush Shekhar — AI Engineer building intelligent systems at scale.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PAGE LOADER -->
+<div class="page-loader">
+  <div class="loader-logo">AYUSH SHEKHAR</div>
+  <div class="loader-bar"></div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="#hero" class="nav-logo"><div class="hex"><span>AS</span></div></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<ul class="mobile-menu">
+  <li><a href="#about">About</a></li>
+  <li><a href="#skills">Skills</a></li>
+  <li><a href="#experience">Experience</a></li>
+  <li><a href="#projects">Projects</a></li>
+  <li><a href="#education">Education</a></li>
+  <li><a href="#publications">Publications</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <canvas id="starfield"></canvas>
+  <div class="orb orb-gold" style="top:10%;left:-5%;"></div>
+  <div class="orb orb-blue" style="bottom:15%;right:-8%;"></div>
+  <div class="hero-container">
+    <div class="hero-content-left">
+      <div class="hero-badge" style="justify-content: flex-start; background: transparent; padding: 0; border: none; letter-spacing: 2px; font-weight: bold;">
+        HELLO, I'M
+      </div>
+      <h1 class="hero-name" style="text-align: left;">Ayush <span style="color: var(--text-primary);">Shekhar</span></h1>
+      <p class="hero-tagline" style="text-align: left;">Experienced <span>AI Engineer</span></p>
+      
+      <p class="hero-desc" style="text-align: left; max-width: 90%; margin-top: 1.5rem; color: var(--text-secondary); line-height: 1.8;">
+        Dynamic and results-oriented AI Engineer specializing in architecting scalable solutions and leading transformative projects. Proven track record in fine-tuning LLMs, implementing RAG pipelines, and deploying computer vision models.
+      </p>
+      
+      <div class="hero-ctas" style="justify-content: flex-start; margin-top: 2rem;">
+        <a href="#contact" class="btn-gold" style="background: var(--gold); color: var(--bg-primary); border-color: var(--gold);">Hire Me</a>
+        <a href="#projects" class="btn-outline">Download Resume</a>
+      </div>
+      
+      <div class="hero-socials-new">
+        <a href="https://github.com/" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></a>
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a href="mailto:ayush03shekhar@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
+      </div>
+    </div>
+    
+    <div class="hero-content-right">
+      <div class="hero-photo-wrapper">
+        <img src="photo.jpg" alt="Ayush Shekhar" class="hero-photo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item reveal" data-delay="0">
+    <div class="stat-number" data-count="7" data-suffix="+">0</div>
+    <div class="stat-label">Projects Built</div>
+  </div>
+  <div class="stat-item reveal" data-delay="100">
+    <div class="stat-number" data-count="96.66" data-suffix="%">0</div>
+    <div class="stat-label">Best Accuracy</div>
+  </div>
+  <div class="stat-item reveal" data-delay="200">
+    <div class="stat-number" data-count="5" data-suffix="+">0</div>
+    <div class="stat-label">Publications</div>
+  </div>
+  <div class="stat-item reveal" data-delay="300">
+    <div class="stat-number" data-count="9.62">0</div>
+    <div class="stat-label">M.Tech CGPA</div>
+  </div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="about-grid">
+    <div class="reveal" data-delay="100">
+      <div class="about-photo-card">
+        <img src="photo.jpg" alt="Ayush Shekhar">
+      </div>
+    </div>
+    <div class="about-text reveal" data-delay="200">
+      <p class="section-subtitle" style="text-align: left;">ABOUT ME</p>
+      <h2 class="section-title" style="text-align: left; font-size: 2.5rem;">Driven, Innovative <br><span style="color: var(--gold);">AI Engineer</span></h2>
+      <p style="margin-top: 1.5rem; color: var(--text-secondary); line-height: 1.8;">
+        More than a year of hands-on experience in the development of intelligent AI solutions. A conscientious engineer who pays attention to details, deeply passionate about model optimization, always willing and ready to learn new concepts.
+      </p>
+      <ul class="about-highlights" style="margin-top: 2rem; list-style: none; padding: 0;">
+        <li style="margin-bottom: 1rem; display: flex; align-items: flex-start; gap: 10px;">
+          <span style="color: var(--gold); margin-top: 3px;">✔</span> Develop highly interactive and robust AI pipelines (RAG, LLMs)
+        </li>
+        <li style="margin-bottom: 1rem; display: flex; align-items: flex-start; gap: 10px;">
+          <span style="color: var(--gold); margin-top: 3px;">✔</span> Integration of Computer Vision models (YOLOv8, ResNet) into production
+        </li>
+        <li style="margin-bottom: 1rem; display: flex; align-items: flex-start; gap: 10px;">
+          <span style="color: var(--gold); margin-top: 3px;">✔</span> Develop highly interactive Backend / API services using FastAPI
+        </li>
+        <li style="margin-bottom: 1rem; display: flex; align-items: flex-start; gap: 10px;">
+          <span style="color: var(--gold); margin-top: 3px;">✔</span> Continuous optimization to reduce latency and improve system efficiency
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- SKILLS (Grid Layout) -->
+<section class="section" id="skills">
+  <p class="section-subtitle reveal" style="text-align: center;">MY TALENT</p>
+  <h2 class="section-title reveal" style="text-align: center;">Professional <span>Skills</span></h2>
+  
+  <div class="skills-grid-new reveal" data-delay="100">
+    <div class="skill-box"><div class="skill-icon">🐍</div><span>Python</span></div>
+    <div class="skill-box"><div class="skill-icon">⚡</div><span>C++</span></div>
+    <div class="skill-box"><div class="skill-icon">☕</div><span>Java</span></div>
+    <div class="skill-box"><div class="skill-icon">🛢️</div><span>SQL</span></div>
+    
+    <div class="skill-box"><div class="skill-icon">🔥</div><span>PyTorch</span></div>
+    <div class="skill-box"><div class="skill-icon">🧠</div><span>TensorFlow</span></div>
+    <div class="skill-box"><div class="skill-icon">📊</div><span>Scikit-Learn</span></div>
+    <div class="skill-box"><div class="skill-icon">🔧</div><span>Keras</span></div>
+    
+    <div class="skill-box"><div class="skill-icon">🤖</div><span>LLMs</span></div>
+    <div class="skill-box"><div class="skill-icon">📚</div><span>RAG</span></div>
+    <div class="skill-box"><div class="skill-icon">👁️</div><span>Computer Vision</span></div>
+    <div class="skill-box"><div class="skill-icon">💬</div><span>NLP</span></div>
+    
+    <div class="skill-box"><div class="skill-icon">🚀</div><span>FastAPI</span></div>
+    <div class="skill-box"><div class="skill-icon">☁️</div><span>AWS</span></div>
+    <div class="skill-box"><div class="skill-icon">🍃</div><span>MongoDB</span></div>
+    <div class="skill-box"><div class="skill-icon">🐘</div><span>PostgreSQL</span></div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- EXPERIENCE (Resume Format) -->
+<section class="section" id="experience">
+  <p class="section-subtitle reveal" style="text-align: center;">MY RESUME</p>
+  <h2 class="section-title reveal" style="text-align: center;">Internship <span>Projects</span> Experience</h2>
+  
+  <div class="exp-container reveal" data-delay="100">
+    
+    <!-- CARD 1 -->
+    <div class="exp-timeline-card">
+      <div class="exp-icon-wrapper"><div class="exp-icon">🔬</div></div>
+      <div class="exp-card-inner">
+        <div class="exp-header-new">
+          <div class="exp-title-area">
+            <h3 style="color: var(--text-primary); font-family: 'Orbitron', sans-serif; font-size: 1.1rem;">TSS Consultancy Pvt. Ltd.</h3>
+            <p style="color: var(--gold); font-size: 0.95rem; margin-top: 5px; font-weight: 600;">Bidirectional Address Inference Engine</p>
+          </div>
+          <div class="exp-date-area" style="color: var(--text-subtle); font-size: 0.8rem; font-weight: bold; font-family: 'JetBrains Mono', monospace;">
+            Nov 2023 – Aug 2024
+          </div>
+        </div>
+        <ul class="exp-bullets-new">
+          <li>Identified that existing rule-based address parsing required 100% manual correction due to incomplete user inputs.</li>
+          <li>Benchmarked structured entity inference across RNN → LSTM → BERT (60–70% accuracy ceiling), then manually curated 1,000+ real-world address records from diverse web sources.</li>
+          <li>Fine-tuned <strong>Falcon LLM</strong> on the proprietary dataset to build a bidirectional completion engine: inferring missing city/state from street number + PIN code, and generating missing PIN codes from locality + city context.</li>
+          <li>Achieved <strong>88% end-to-end inference accuracy</strong> and eliminated the entire manual correction step from the production data pipeline.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="exp-timeline-card">
+      <div class="exp-icon-wrapper"><div class="exp-icon">📄</div></div>
+      <div class="exp-card-inner">
+        <div class="exp-header-new">
+          <div class="exp-title-area">
+            <h3 style="color: var(--text-primary); font-family: 'Orbitron', sans-serif; font-size: 1.1rem;">TSS Consultancy Pvt. Ltd.</h3>
+            <p style="color: var(--gold); font-size: 0.95rem; margin-top: 5px; font-weight: 600;">Document AI & Table Extraction</p>
+          </div>
+          <div class="exp-date-area" style="color: var(--text-subtle); font-size: 0.8rem; font-weight: bold; font-family: 'JetBrains Mono', monospace;">
+            Nov 2023 – Aug 2024
+          </div>
+        </div>
+        <ul class="exp-bullets-new">
+          <li>Annotated 1,000+ PDF documents using Roboflow and adapted the <strong>TATR (Table Transformer)</strong> model on custom-labelled data.</li>
+          <li>Achieved <strong>95% table-detection accuracy</strong>, enabling automated structured table extraction.</li>
+          <li>Built a highly efficient one-click Excel export functionality for the extracted table data.</li>
+          <li>Reduced client reporting turnaround by cutting manual data-entry effort by <strong>60%+</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+  <p class="section-subtitle reveal">systems built from zero to production</p>
+  <div class="projects-grid">
+
+    <div class="glass project-card reveal" data-delay="0" data-project="medcollab">
+      <span class="badge badge-live"><span class="pulse"></span> FEATURED · LIVE</span>
+      <h3>MedCollab — AI-Powered Telemedicine Platform</h3>
+      <p class="date-label">Feb 2026 – Apr 2026</p>
+      <p>Global telemedicine platform with AI Consultation Summary Engine and AI Doctor Recommendation System with ML ranking model.</p>
+      <div class="project-stack">
+        <span>FastAPI</span><span>JWT</span><span>PostgreSQL</span><span>MongoDB</span><span>OpenAI API</span><span>Next.js</span>
+      </div>
+      <a href="https://med-collab.vercel.app/" target="_blank" class="project-link" onclick="event.stopPropagation()">View Live →</a>
+    </div>
+
+    <div class="glass project-card reveal" data-delay="100" data-project="hospai">
+      <span class="badge badge-progress">⏳ IN PROGRESS</span>
+      <h3>HOSP-AI COMMAND — Hospital Ops Decision Support</h3>
+      <p class="date-label">Jan 2026 – Present</p>
+      <p>RAG-powered decision support with ICU load prediction, plain-language AI explanation layer, designed for HMS integration.</p>
+      <div class="project-stack">
+        <span>LangChain</span><span>FAISS/Pinecone</span><span>GPT API</span><span>Streamlit</span><span>Python</span>
+      </div>
+    </div>
+
+    <div class="glass project-card reveal" data-delay="200" data-project="tractor">
+      <span class="badge badge-acc">🎯 96.66% ACCURACY</span>
+      <h3>Autonomous Smart Tractor — Precision Agriculture</h3>
+      <p class="date-label">Sep 2024 – Nov 2024</p>
+      <p>ResNet-50 crop disease detection (96.66% acc), YOLOv8 obstacle detection with 6-class custom dataset, Django dashboard with crop recommendation engine.</p>
+      <div class="project-stack">
+        <span>Python</span><span>CNN</span><span>LiDAR</span><span>PyTorch</span><span>YOLOv8</span>
+      </div>
+    </div>
+
+    <div class="glass project-card reveal" data-delay="300" data-project="tatr">
+      <h3>Table Detection Using TATR Model</h3>
+      <p class="date-label">Apr 2024 – May 2024</p>
+      <p>Fine-tuned TATR on custom annotated data, automated table extraction pipeline to Excel, enhanced data processing efficiency.</p>
+      <div class="project-stack"><span>Python</span><span>TATR</span><span>Roboflow</span></div>
+    </div>
+
+    <div class="glass project-card reveal" data-delay="0" data-project="address">
+      <h3>Address Parsing Using Falcon</h3>
+      <p class="date-label">Dec 2023 – Jan 2024</p>
+      <p>Fine-tuned Falcon for incomplete address parsing, generates full addresses with state/country, improved standardization for location-based services.</p>
+      <div class="project-stack"><span>Python</span><span>Falcon LLM</span><span>NLP</span></div>
+    </div>
+
+    <div class="glass project-card reveal" data-delay="100" data-project="alumni">
+      <h3>Alumni Dashboard</h3>
+      <p class="date-label">Nov 2023 – Dec 2023</p>
+      <p>Interactive dashboard illuminating alumni educational journeys, demographic analysis, and diversity insights.</p>
+      <div class="project-stack"><span>Power BI</span></div>
+    </div>
+
+    <div class="glass project-card reveal" data-delay="200" data-project="parkwhiz">
+      <h3>ParkWhiz — A Parking Solution</h3>
+      <p class="date-label">Mar 2023 – Apr 2023</p>
+      <p>IoT sensor + API integration for real-time parking occupancy, algorithm classifying spaces as empty/full.</p>
+      <div class="project-stack"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Firebase</span></div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- EDUCATION -->
+<section class="section" id="education">
+  <h2 class="section-title reveal">Education</h2>
+  <p class="section-subtitle reveal">academic foundation</p>
+  <div class="edu-grid">
+    <div class="glass edu-card reveal" data-delay="0">
+      <h3>M.Tech — CS (AI &amp; Data Science)</h3>
+      <p class="uni">KIIT, Bhubaneswar</p>
+      <p class="year">2025 – 2027</p>
+      <div class="edu-cgpa"><span data-count="9.62">0</span></div>
+    </div>
+    <div class="glass edu-card reveal" data-delay="150">
+      <h3>B.Tech — CS (Artificial Intelligence)</h3>
+      <p class="uni">Marwadi University, Gujarat</p>
+      <p class="year">2021 – 2025</p>
+      <div class="edu-cgpa"><span data-count="8.91">0</span></div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- PUBLICATIONS -->
+<section class="section" id="publications">
+  <h2 class="section-title reveal">Publications &amp; <span>Achievements</span></h2>
+  <p class="section-subtitle reveal">research, patents &amp; recognition</p>
+  <div class="pub-grid">
+    <div class="glass pub-card reveal" data-delay="0">
+      <div class="pub-icon">🏅</div>
+      <div><p class="pub-type">Patent (Granted)</p><h4>Self-Contained Plant Care System</h4></div>
+    </div>
+    <div class="glass pub-card reveal" data-delay="100">
+      <div class="pub-icon">📄</div>
+      <div><p class="pub-type">Research Paper</p><h4>Advancing Attendance Monitoring via ML-Driven Facial Recognition</h4></div>
+    </div>
+    <div class="glass pub-card reveal" data-delay="200">
+      <div class="pub-icon">📘</div>
+      <div><p class="pub-type">Book Chapter (Sole Author)</p><h4>OpenAI's Strategies and Sustainable Innovation</h4></div>
+    </div>
+    <div class="glass pub-card reveal" data-delay="300">
+      <div class="pub-icon">📘</div>
+      <div><p class="pub-type">Book Chapter (Sole Author)</p><h4>IoT Infrastructure in Smart Cities</h4></div>
+    </div>
+    <div class="glass pub-card reveal" data-delay="400">
+      <div class="pub-icon">📘</div>
+      <div><p class="pub-type">Book Chapter (Sole Author)</p><h4>Future of AI and Generative AI in Virtual Worlds</h4></div>
+    </div>
+    <div class="glass pub-card reveal" data-delay="500">
+      <div class="pub-icon">🏆</div>
+      <div><p class="pub-type">Hackathon Finalist</p><h4>Finalist — Intellify 1.0 National Level Hackathon (2023)</h4></div>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- CERTIFICATIONS -->
+<section class="section" id="certifications">
+  <h2 class="section-title reveal">Certifications</h2>
+  <div class="cert-scroll">
+    <div class="glass cert-card reveal" data-delay="0">
+      <div class="cert-icon">🎓</div>
+      <h4>AI for Everyone</h4>
+      <p class="provider">Coursera</p>
+    </div>
+    <div class="glass cert-card reveal" data-delay="100">
+      <div class="cert-icon">🗄️</div>
+      <h4>Database Programming with SQL</h4>
+      <p class="provider">Oracle Academy</p>
+    </div>
+    <div class="glass cert-card reveal" data-delay="200">
+      <div class="cert-icon">🤖</div>
+      <h4>Machine Learning with Python</h4>
+      <p class="provider">Coursera</p>
+    </div>
+    <div class="glass cert-card reveal" data-delay="300">
+      <div class="cert-icon">📊</div>
+      <h4>Data Analytics Essentials</h4>
+      <p class="provider">Cisco</p>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider">
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <h2 class="contact-heading reveal">Let's build something <span style="color:var(--gold)">intelligent.</span></h2>
+  <p class="contact-sub reveal" data-delay="50">open to collaborations, research & full-time roles</p>
+  <div class="reveal" data-delay="100">
+    <a href="mailto:ayush03shekhar@gmail.com" class="contact-email">✉ ayush03shekhar@gmail.com</a>
+  </div>
+  <div class="contact-socials reveal" data-delay="200">
+    <a href="https://github.com/" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg></a>
+    <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+    <a href="https://leetcode.com/" target="_blank" aria-label="LeetCode"><svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M13.483 0a1.374 1.374 0 00-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 00-1.209 2.104 5.35 5.35 0 00-.125.513 5.527 5.527 0 00.062 2.362 5.83 5.83 0 00.349 1.017 5.938 5.938 0 001.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414 0-1.955-.531-.53-1.408-.536-1.942-.009l-2.382 2.378c-1.09 1.09-2.86 1.091-3.955.009l-4.27-4.186a3.445 3.445 0 01-.607-.853 3.41 3.41 0 01-.249-.837 3.175 3.175 0 01.035-1.37 3.03 3.03 0 01.56-1.159L9.764 7.7l4.475-4.478a.513.513 0 01.111-.064.503.503 0 01.124-.038.537.537 0 01.527.186l2.852 2.95a.513.513 0 010 .725l-5.48 5.317a1.378 1.378 0 000 1.955 1.378 1.378 0 001.955 0l5.48-5.317a3.288 3.288 0 000-4.636l-2.852-2.95A3.405 3.405 0 0013.483 0z"/></svg></a>
+  </div>
+  <form class="contact-form reveal" data-delay="300" id="contact-form">
+    <input type="text" placeholder="Your Name" required id="form-name" name="name">
+    <input type="email" placeholder="Your Email" required id="form-email" name="email">
+    <div class="form-row">
+      <select required id="form-domain" name="domain">
+        <option value="" disabled selected>Select Domain</option>
+        <option value="AI / ML">AI / ML</option>
+        <option value="Cloud Computing">Cloud Computing</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Dashboard Development">Dashboard Development</option>
+        <option value="Research Paper Writing">Research Paper Writing</option>
+        <option value="Other">Other</option>
+      </select>
+      <select required id="form-salary" name="salary">
+        <option value="" disabled selected>Budget / Salary Range</option>
+        <option value="Below ₹25,000">Below ₹25,000</option>
+        <option value="₹25,000 - ₹50,000">₹25,000 - ₹50,000</option>
+        <option value="₹50,000 - ₹1,00,000">₹50,000 - ₹1,00,000</option>
+        <option value="₹1,00,000 - ₹3,00,000">₹1,00,000 - ₹3,00,000</option>
+        <option value="₹3,00,000+">₹3,00,000+</option>
+        <option value="Negotiable">Negotiable</option>
+      </select>
+    </div>
+    <textarea placeholder="Additional Message (Optional)" id="form-message" name="message"></textarea>
+    <button type="submit" class="btn-gold">Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p><span class="footer-brand">Ayush Shekhar</span> © 2025 · Built with curiosity and code</p>
+</footer>
+
+<!-- PROJECT MODAL -->
+<div class="modal-overlay" id="project-modal">
+  <div class="project-modal">
+    <button class="modal-close" aria-label="Close modal">×</button>
+    <div class="modal-body" id="modal-content-body">
+      <!-- Content injected via JS -->
+    </div>
+  </div>
+</div>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
